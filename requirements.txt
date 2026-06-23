@@ -1,5 +1,5 @@
 fitparse==1.1.0
-GDAL==2.4.1
+GDAL==3.13.0
 gpx-parser==0.0.4
 gpxpy==1.3.5
 matplotlib
